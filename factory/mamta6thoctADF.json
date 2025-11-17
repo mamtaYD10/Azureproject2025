@@ -1,0 +1,9 @@
+{
+	"name": "mamta6thoctADF",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "480c2567-47e5-48cc-b616-9c5e5b54e310",
+		"tenantId": "d67aa219-f679-486b-9789-9a1acf8ac731"
+	}
+}
